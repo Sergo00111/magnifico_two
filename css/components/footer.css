@@ -1,0 +1,33 @@
+.footer{
+    display: flex;
+    justify-content: space-between;
+    padding: 93px 0;
+}
+
+.footer__info{
+    display: flex;
+    gap: 8px;
+}
+
+.footer__logo{
+    font-size: 18px;
+    color: #0F172A;
+    font-weight: 500;
+}
+
+.footer__tag{
+    font-size: 16px;
+    color: #475569;
+    font-weight: normal;
+}
+
+.footer__nav {
+    display: flex;
+    gap: 24px;
+    list-style: none;
+}
+
+.footer__nav li a{
+font-size: 16px;
+color: #475569;
+}

@@ -1,0 +1,13 @@
+@import 'basic/reset.css';
+@import 'basic/fonts.css';
+@import 'basic/vars.css';
+@import '/css/global.css';
+@import '/css/components/btn.css';
+
+
+
+@import '/css/components/btn.css';
+@import '/css/components/footer.css';
+@import '/css/components/header.css';
+@import '/css/components/adaptive.css';
+@import '/css/components/burger.css'

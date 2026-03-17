@@ -1,0 +1,214 @@
+@media (max-width:815px) {
+    .header__navigation {
+        display: none;
+    }
+
+    .header__button {
+        display: none;
+    }
+
+    .main__title {
+        margin-top: 48px;
+        font-size: 40px;
+        font-weight: 700;
+        max-width: 815px;
+        width: 100%;
+        margin-bottom: 24px;
+        
+    }
+
+    .container {
+        padding: 0 16px;
+        margin: 0 auto;
+        max-width: 815px;
+    width: 100%;
+    }
+
+    body {
+        max-width: 815px;
+        margin: 0 auto;
+    }
+
+    .main__text{
+        max-width: 815px;
+        width: 100%;
+        font-size: 16px;
+        font-weight: 400;
+    }
+
+    .main__picture{
+        max-width: 600px;
+        width: 100%;
+        margin: 0 auto;
+        min-width: 10px;
+    }
+
+    .main{
+        max-width: 815px;
+        width: 100%;
+        display: block;
+        margin-bottom: 0;
+    }
+
+    .phone__app__element{
+        display: block;
+        max-width: 600px;
+        width: 100%;
+        margin-bottom: 32px;
+    }
+
+    .enjoy{
+        display: block;
+        margin-bottom: 0;
+    }
+
+    .enjoy__link{
+        margin-bottom: 44px;
+    }
+
+    .enjoy__title{
+        font-size: 40px;
+        font-weight: 700;
+    }
+
+    .enjoy__text{
+        font-size: 16px;
+        font-weight: 400;
+    }
+
+    label svg{
+        display: none;
+    }
+
+
+     .get{
+        display: block;
+        padding-bottom: 0;
+    }
+
+    .get__link{
+        margin-bottom: 44px;
+    }
+
+    .get__title{
+        font-size: 40px;
+        font-weight: 700;
+    }
+
+    .get__text{
+        font-size: 16px;
+        font-weight: 400;
+    }
+
+    label svg{
+        display: none;
+    }
+
+    .get__picture{
+        margin-bottom: 48px;
+    }
+
+    .Problems{
+        display: block;
+        padding: 48px 24px ;
+        margin-bottom: 0;
+    }
+
+    .Problems__title{
+        font-size: 40px;
+        font-weight: 700;
+    }
+
+    .Problems__text{
+        font-size: 16px;
+        font-weight: 400;
+    }
+
+
+    .Problems__picture{
+        display: none;
+    }
+
+    .footer{
+        flex-direction: column;
+        gap: 16px;
+        max-width: 815px;
+        width: 100%;
+    }
+
+    .footer__info{
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .footer__nav{
+      min-width: 10px; 
+      width: 100%; 
+    }
+
+    .burger {
+        display: flex;
+        align-items: end;
+
+        
+    }
+
+    .burger__menu{
+    display: block;
+    min-width: 20px;
+    max-width: 400px;
+    width: 100%;
+}
+}
+
+@media (max-width:475px) {
+   .footer__nav{
+    flex-direction: column;
+   } 
+}
+
+@media (max-width:1150px) {
+   .Problems__picture{
+        display: none;
+    }
+}
+
+@media (max-width:950px) {
+   .main__title {
+        font-size: 48px;
+    }
+
+    .main__text{
+        font-size: 14px;
+    }
+
+    .email__input{
+        font-size: 14px;
+    }
+
+
+    .enjoy__title {
+        font-size: 48px;
+    }
+
+    .enjoy__text{
+        font-size: 14px;
+    }
+
+    .get__title {
+        font-size: 48px;
+    }
+
+    .get__text{
+        font-size: 14px;
+    }
+
+    .Problems__title {
+        font-size: 48px;
+    }
+
+    .Problems__text{
+        font-size: 14px;
+    }
+
+}

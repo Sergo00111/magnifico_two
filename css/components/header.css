@@ -1,0 +1,39 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    font-family: 'Roboto';
+    font-weight: 700;
+    border-bottom: #E2E8F0 1px solid;
+    align-items: center;
+    padding: 24px 0;
+    margin-bottom: 80px;
+    position: relative;
+    
+}
+
+
+.header__logo {
+    font-size: 32px;
+}
+
+.header__navigation {
+    display: flex;
+    gap: 8px;
+    list-style: none;
+}
+
+.navigation__link {
+    padding: 12px 8px;
+    display: flex;
+    color: #0F172A;
+    font-weight: normal;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.burger{
+    display: none;
+    margin-left: auto;
+}
+
+

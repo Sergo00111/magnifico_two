@@ -1,0 +1,193 @@
+/* Максимальный сброс (reset) с упором на формы */
+*,
+*::before,
+*::after {
+  box-sizing: border-box; /* Чтобы padding и border не ломали ширину */
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* Убираем дефолтные отступы у типографских элементов */
+h1, h2, h3, h4, h5, h6, p, ul, ol, li, figure, figcaption, blockquote, dl, dd {
+  margin: 0;
+  padding: 0;
+}
+
+/* Базовое наследование шрифтов для форм (обычно формы не наследуют шрифты) */
+input,
+button,
+textarea,
+select {
+  font: inherit; /* Наследуем размер и семейство шрифта от родителя */
+  letter-spacing: inherit; /* Полезно для кнопок */
+  word-spacing: inherit;
+}
+
+/* Убираем стандартные обводки, но оставляем для фокуса (потом добавим свои) */
+:focus {
+  outline: none;
+}
+
+/* ---- СБРОС ДЛЯ INPUT ---- */
+
+/* Убираем тени и скругления у текстовых полей в iOS */
+input,
+textarea {
+  -webkit-appearance: none;
+  appearance: none;
+  border-radius: 0; /* Убираем скругление на мобильных устройствах */
+}
+
+/* Убираем крестик в IE у текстовых полей */
+input::-ms-clear {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+/* Убираем глаз (пароль) в IE */
+input::-ms-reveal {
+  display: none;
+}
+
+/* Убираем дефолтный фон при автозаполнении в Chrome/Safari */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 30px white inset !important; /* Меняем белый на свой фон */
+  -webkit-text-fill-color: #000 !important; /* Меняем черный на свой цвет */
+  caret-color: inherit;
+}
+
+/* Убираем стрелки у number input */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Убираем стандартный календарь у date picker (чтобы сделать свой) */
+input[type="date"]::-webkit-inner-spin-button,
+input[type="date"]::-webkit-calendar-picker-indicator {
+  display: none;
+  -webkit-appearance: none;
+}
+
+/* ---- СБРОС ДЛЯ BUTTON ---- */
+
+button {
+  border: none;
+  background: none;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  color: inherit; /* Наследуем цвет текста */
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+/* Убираем внутренние отступы у кнопок в Firefox */
+button::-moz-focus-inner {
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+
+/* ---- СБРОС ДЛЯ SELECT ---- */
+
+select {
+  border: none;
+  background: none;
+  -webkit-appearance: none;
+  appearance: none;
+  cursor: pointer;
+}
+
+/* Убираем стрелку в IE */
+select::-ms-expand {
+  display: none;
+}
+
+/* ---- СБРОС ДЛЯ TEXTAREA ---- */
+
+textarea {
+  border: none;
+  background: none;
+  resize: vertical; /* Можно менять на none или both */
+  overflow: auto; /* Убираем скролл в IE */
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+/* ---- СБРОС ДЛЯ CHECKBOX и RADIO ---- */
+
+input[type="checkbox"],
+input[type="radio"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: auto; /* Сбросим размеры, чтобы задать свои */
+  height: auto;
+  margin: 0;
+  padding: 0;
+  border: none;
+  background: none;
+}
+
+/* ---- СБРОС ДЛЯ PROGRESS и METER ---- */
+
+progress,
+meter {
+  -webkit-appearance: none;
+  appearance: none;
+  border: none;
+  background: none;
+}
+
+/* ---- СБРОС ДЛЯ FIELDSET и LEGEND ---- */
+
+fieldset {
+  border: none;
+  margin: 0;
+  padding: 0;
+}
+
+legend {
+  display: block;
+  padding: 0;
+  margin: 0;
+}
+
+/* ---- СБРОС ДЛЯ ДОП ЭЛЕМЕНТОВ ФОРМ ---- */
+
+optgroup {
+  font-style: normal;
+  font-weight: normal;
+}
+
+output {
+  display: inline-block;
+}
+
+/* Сброс для placeholder */
+::placeholder {
+  color: inherit;
+  opacity: 0.5; /* Стандартная полупрозрачность */
+}
+
+/* Сброс для иконок календаря/клера в Edge */
+input::-webkit-clear-button,
+input::-webkit-calendar-picker-indicator {
+  display: none;
+}
+
+body{
+	list-style: none;
+}
